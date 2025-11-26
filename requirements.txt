@@ -1,0 +1,9 @@
+flask
+pyspark
+findspark
+matplotlib
+seaborn
+pandas
+scikit-learn
+numpy
+Werkzeug
